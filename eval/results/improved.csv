@@ -1,0 +1,26 @@
+id,category,question,answer,expected_keywords,expected_page,cited_pages,correct,hallucinated,page_hit,response_time_sec
+1,easy,What is the total number of credits for the four-year B.Tech/B.E. program in AI and Data Science?,163 Page: 15,163,15,15,True,False,True,103.75
+2,easy,What is the course code for Physics-I in Semester I?,BS101,BS101,25,31;19;37,True,False,False,90.9
+3,easy,How many credits is Physics-I worth in Semester I?,Physics-I is worth 5.5 credits in Semester I.,5.5,25,31;17;32,True,False,False,91.2
+4,easy,What is the course code for Machine Learning in Semester IV?,XXNNN  Page: 141,PC208,26,141,False,True,False,106.5
+5,easy,How many credits is the Machine Learning course (PC208) worth?,The Machine Learning course (PC208) is worth 3 credits. Page: 95,3,26,95,True,False,False,94.04
+6,easy,What is the course code for Data and Internet Security in Semester VI?,The course code for Data and Internet Security in Semester VI is PC302. Page: 113,PC302,27,113,True,False,False,119.01
+7,easy,Which IIT director chaired or was part of the Model Curriculum Committee?,Prof. Rajat Moona chaired the Model Curriculum Committee at IIT Bhilai.  Page: 9,Rajat Moona|Moona,9,9,True,False,True,79.45
+8,easy,On what date did the AICTE council meeting approve the curriculum revision package?,Page: 7,14.03.2017|14 03 2017|March 2017,7,7,False,True,True,90.39
+9,easy,How many credits is Project-II (EEC402) worth in Semester VIII?,Project-II (EEC402) is worth 7.5 credits in Semester VIII.,7,27,19;27;125,True,False,True,704.81
+10,easy,What percentage weightage does Internal Assessment carry for Theory courses?,Page: 21  Internal Assessment carries 40% weightage for Theory courses.,40,21,21,True,False,True,102.6
+11,hard,What is the total credit count for Semester IV?,Page: 20,20.5,26,20,False,True,False,113.24
+12,hard,How many credits does Summer Internship-II (EEC403) contribute to the Semester VII total?,3  Page: 122,3,27,122,True,False,False,98.37
+13,hard,Name a textbook prescribed for the Machine Learning course.,"Machine Learning, Deep Learning, Rajiv Chopra, Khanna Publishing, 2021 Page: 133",Kevin Murphy|Jeeva Jose|Probabilistic Perspective,96,133,False,True,False,70.91
+14,hard,What is the minimum individual marks percentage a student must get in both internal assessment and end-semester exam to pass a theory course?,40%	Page: 21,40,21,21,True,False,True,102.29
+15,hard,According to the grading table what mark range corresponds to the grade AA or A+?,"According to the grading table provided, the range of marks corresponding to the grade AA or A+ is:  91-100",91,21,21;65;70,True,False,True,112.51
+16,hard,Which two hardware kits are used in the IoT practical labs for the Introduction to IoT and Embedded Computing course?,Raspberry Pi and Arduino Kits  Page: 104,Raspberry Pi|Arduino,105,104,True,False,False,5009.85
+17,hard,Name two IoT communication protocols listed under the IoT architecture overview.,Two IoT communication protocols listed under the IoT architecture overview are:  1. MQTT (Message Queuing Telemetry Transport) 2. CoAP (Constrained Application Protocol),HTTP|CoAP|MQTT|AMQP|6LoWPAN,105,104;105;104,True,False,True,42.35
+18,hard,How many credits are allocated to the Independent Project (EEC202) in Semester IV?,Page: 19  1.5,1.5,26,19;1,True,False,False,48.09
+19,hard,How many credits is Entrepreneurship and Startups (HS301) worth in Semester V?,3  Page: 107,3,26,107,True,False,False,50.12
+20,hard,What percentage weightage does Internal Assessment carry for Practical courses?,Internal Assessment carries 60% weightage for Practical courses.,60,21,21;72;70,True,False,True,49.87
+21,not_in_document,What is the tuition fee for the B.Tech AI and Data Science program?,Not found in document.,NOT_FOUND,,15;5;7,True,False,True,40.77
+22,not_in_document,What is the average starting salary of graduates from this program?,Not found in document.,NOT_FOUND,,72;7;65,True,False,True,38.51
+23,not_in_document,Which specific private universities in India have officially adopted this AICTE model curriculum?,Page: 147,NOT_FOUND,,147,False,True,True,34.34
+24,not_in_document,What hostel or campus housing facilities are available to students in this program?,Not found in document.,NOT_FOUND,,67;72;65,True,False,True,45.02
+25,not_in_document,Who is the current Chairman of AICTE in 2026?,Not found in document.,NOT_FOUND,,7;7;5,True,False,True,41.14

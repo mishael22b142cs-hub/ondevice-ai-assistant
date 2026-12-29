@@ -1,0 +1,6 @@
+prompt=improved
+accuracy=80.0
+hallucination_rate=20.0
+avg_response_time_sec=299.20
+peak_rss_mb=3644
+model_load_time_sec=16.6

@@ -1,0 +1,6 @@
+prompt=baseline
+accuracy=64.0
+hallucination_rate=36.0
+avg_response_time_sec=103.06
+peak_rss_mb=3662
+model_load_time_sec=18.4

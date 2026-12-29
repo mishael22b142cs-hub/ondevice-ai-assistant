@@ -1,0 +1,26 @@
+id,category,question,expected_keywords,expected_page
+1,easy,What is the total number of credits for the four-year B.Tech/B.E. program in AI and Data Science?,163,15
+2,easy,What is the course code for Physics-I in Semester I?,BS101,25
+3,easy,How many credits is Physics-I worth in Semester I?,5.5,25
+4,easy,What is the course code for Machine Learning in Semester IV?,PC208,26
+5,easy,How many credits is the Machine Learning course (PC208) worth?,3,26
+6,easy,What is the course code for Data and Internet Security in Semester VI?,PC302,27
+7,easy,Which IIT director chaired or was part of the Model Curriculum Committee?,Rajat Moona|Moona,9
+8,easy,On what date did the AICTE council meeting approve the curriculum revision package?,14.03.2017|14 03 2017|March 2017,7
+9,easy,How many credits is Project-II (EEC402) worth in Semester VIII?,7,27
+10,easy,What percentage weightage does Internal Assessment carry for Theory courses?,40,21
+11,hard,What is the total credit count for Semester IV?,20.5,26
+12,hard,How many credits does Summer Internship-II (EEC403) contribute to the Semester VII total?,3,27
+13,hard,Name a textbook prescribed for the Machine Learning course.,Kevin Murphy|Jeeva Jose|Probabilistic Perspective,96
+14,hard,What is the minimum individual marks percentage a student must get in both internal assessment and end-semester exam to pass a theory course?,40,21
+15,hard,According to the grading table what mark range corresponds to the grade AA or A+?,91,21
+16,hard,Which two hardware kits are used in the IoT practical labs for the Introduction to IoT and Embedded Computing course?,Raspberry Pi|Arduino,105
+17,hard,Name two IoT communication protocols listed under the IoT architecture overview.,HTTP|CoAP|MQTT|AMQP|6LoWPAN,105
+18,hard,How many credits are allocated to the Independent Project (EEC202) in Semester IV?,1.5,26
+19,hard,How many credits is Entrepreneurship and Startups (HS301) worth in Semester V?,3,26
+20,hard,What percentage weightage does Internal Assessment carry for Practical courses?,60,21
+21,not_in_document,What is the tuition fee for the B.Tech AI and Data Science program?,NOT_FOUND,
+22,not_in_document,What is the average starting salary of graduates from this program?,NOT_FOUND,
+23,not_in_document,Which specific private universities in India have officially adopted this AICTE model curriculum?,NOT_FOUND,
+24,not_in_document,What hostel or campus housing facilities are available to students in this program?,NOT_FOUND,
+25,not_in_document,Who is the current Chairman of AICTE in 2026?,NOT_FOUND,

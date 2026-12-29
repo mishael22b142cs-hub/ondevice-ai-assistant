@@ -1,0 +1,26 @@
+rank,university,city_state,institutional_strength,ai_cs_maturity,scale_digital_infra,industry_partnerships,innovation_agility,composite_score,notes
+1,BITS Pilani,"Pilani/Goa/Hyderabad, multi-campus",9,8,8,9,7,82.5,Elite deemed university; top private-sector tech recruiter record in India
+2,Vellore Institute of Technology (VIT) Vellore,"Vellore, Tamil Nadu",8,9,9,8,6,81.5,Publicized NVIDIA/AWS academic AI partnerships; one of the largest engineering intakes nationally
+3,Amrita Vishwa Vidyapeetham,"Coimbatore, Tamil Nadu (multi-campus)",8,9,7,7,7,77.5,Long-standing AI/data-science research specialty, not just a bolted-on department
+4,SRM Institute of Science and Technology,"Kattankulathur, Tamil Nadu",8,8,9,7,6,77.5,Dedicated AI & Data Science department; very large CS/engineering student base
+5,Manipal Academy of Higher Education (MAHE),"Manipal, Karnataka",9,7,8,8,6,77.0,Top-tier brand and placement strength; AI program depth slightly behind SRM
+6,Chandigarh University,"Mohali, Punjab",7,5,9,7,7,69.0,Rapidly rising NIRF trajectory; aggressive scale growth and placement marketing
+7,KIIT (Kalinga Institute of Industrial Technology),"Bhubaneswar, Odisha",7,6,8,7,6,68.0,Large deemed university with consistently solid engineering rank
+8,Lovely Professional University (LPU),"Phagwara, Punjab",6,5,10,7,6,67.0,One of India's largest private universities by enrollment; CS program less AI-research-specific
+9,Amity University,"Noida, UP (multi-campus)",6,6,9,6,6,66.0,Huge multi-campus network; heavy historical investment in ed-tech/LMS infrastructure
+10,Plaksha University,"Mohali, Punjab",6,8,3,7,9,65.0,Boutique deep-tech university purpose-built for engineering/AI education; very small scale
+11,Shiv Nadar University,"Greater Noida, UP",6,7,5,7,8,65.0,High per-student investment; strong tech-industry (HCL) lineage; smaller enrollment
+12,Bennett University,"Greater Noida, UP",5,7,6,7,8,64.5,Times Group-backed; AI-aligned CS curriculum with corporate ties; newer institution
+13,VIT-AP,"Amaravati, Andhra Pradesh",6,7,6,6,7,64.0,Sister campus of VIT leveraging its AI/cloud partnerships; growing fast
+14,Thapar Institute of Engineering and Technology,"Patiala, Punjab",7,6,6,7,6,64.0,Strong engineering-focused deemed university with solid north-India placements
+15,SASTRA University,"Thanjavur, Tamil Nadu",7,6,6,6,6,62.5,Well-regarded South India deemed university; moderate AI-specific program depth
+16,UPES Dehradun,"Dehradun, Uttarakhand",6,6,6,6,7,61.5,Industry-aligned curriculum; growing CS/AI offerings alongside legacy core programs
+17,Jain University,"Bengaluru, Karnataka",5,6,6,6,6,57.5,Benefits from Bengaluru tech-hub proximity for industry linkage
+18,Christ University,"Bengaluru, Karnataka",6,5,6,6,6,57.5,Strong multidisciplinary brand; engineering/CS is not its primary strength
+19,Nirma University,"Ahmedabad, Gujarat",6,5,6,6,6,57.5,Respected engineering reputation in the Gujarat industrial corridor
+20,Symbiosis International University,"Pune, Maharashtra",6,5,6,6,6,57.5,Strong in management/law; moderate engineering/CS scale
+21,Presidency University (Bangalore),"Bengaluru, Karnataka",5,5,5,6,6,53.0,Growing private university benefiting from Bengaluru location
+22,Woxsen University,"Hyderabad, Telangana",5,5,4,5,7,51.0,Newer, business-school-rooted; smaller tech/engineering footprint so far
+23,Ashoka University,"Sonepat, Haryana",6,4,4,5,6,49.5,Elite liberal-arts reputation; does not participate in NIRF; CS not a core strength
+24,O.P. Jindal Global University,"Sonipat, Haryana",6,3,4,5,6,47.0,Elite law/global-affairs focus; engineering/AI is a minor part of its offering
+25,Shoolini University,"Solan, Himachal Pradesh",5,4,4,4,6,45.5,Smaller university with niche strengths in biotech/agriculture over CS/AI
